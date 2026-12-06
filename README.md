@@ -7,4 +7,6 @@ Pilot a salvage ship through a seeded star map of 8 unique sites and a hidden ca
 
 **Run locally:** Serve the `game/` folder with any static server, e.g. `npx serve game` or `python3 -m http.server -d game 8080`, then open `http://localhost:8080` in Chrome.
 
-[![make.fun](https://make.fun/badge/competition/best-space-exploration-game-20261204-1200)](https://make.fun/bounty/best-space-exploration-game-20261204-1200) [![make.fun](https://make.fun/badge/entry/akunpolosan191933-netizen/space-exploration-game)](https://github.com/akunpolosan191933-netizen/space-exploration-game) [![make.fun](https://make.fun/badge/account/crisp-ibis-50)](https://make.fun/u/crisp-ibis-50)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/akunpolosan191933-netizen/space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/akunpolosan191933-netizen/space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
